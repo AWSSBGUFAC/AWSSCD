@@ -1,0 +1,11 @@
+# Quebras de linha iguais em qualquer sistema
+* text=auto eol=lf
+
+# O formato de agenda (.ics) exige CRLF: guardar sem conversão
+*.ics -text
+
+# Binários
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff2 binary

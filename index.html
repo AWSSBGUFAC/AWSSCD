@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AWS Student Community Day Rio Branco 2026 · 18 de dezembro · UFAC</title>
+  <meta name="description" content="Conferência gratuita de um dia sobre computação em nuvem, IA, desenvolvimento, segurança e carreira, organizada pelo AWS Student Builder Group at UFAC. 18 de dezembro de 2026, no Anfiteatro Garibaldi Brasil, em Rio Branco - AC.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="icon" href="assets/img/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/icons/apple-touch-icon.png">
+
+  <!-- Prévia em WhatsApp e redes. Se o site mudar de endereço, atualize og:url e og:image. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://awssbgufac.github.io/AWSSCD/">
+  <meta property="og:title" content="AWS Student Community Day Rio Branco - Acre">
+  <meta property="og:description" content="18 de dezembro de 2026 · UFAC · Gratuito. Palestras, workshops, badge oficial da AWS e networking.">
+  <meta property="og:image" content="https://awssbgufac.github.io/AWSSCD/assets/img/social/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fontes hospedadas no próprio site (IBM Plex, licença OFL) -->
+  <link rel="preload" href="assets/fonts/ibm-plex-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "AWS Student Community Day Rio Branco - Acre",
+    "description": "Conferência anual de um dia inteiro organizada pelo AWS Student Builder Group at UFAC, com apoio oficial da Amazon Web Services.",
+    "startDate": "2026-12-18T07:30:00-05:00",
+    "endDate": "2026-12-18T17:00:00-05:00",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "image": ["https://awssbgufac.github.io/AWSSCD/assets/img/social/og-cover.png"],
+    "location": {
+      "@type": "Place",
+      "name": "Anfiteatro Garibaldi Brasil - Universidade Federal do Acre (UFAC)",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rodovia BR-364, Km 04, Distrito Industrial",
+        "addressLocality": "Rio Branco",
+        "addressRegion": "AC",
+        "addressCountry": "BR"
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "BRL",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/events/317016378/"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "AWS Student Builder Group at Federal University of Acre",
+      "url": "https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Símbolos (glyphs) usados nos quadradinhos. Cada um ocupa uma grade de 64×64. -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="g-dot" viewBox="0 0 64 64"><circle cx="32" cy="32" r="15"/></symbol>
+    <symbol id="g-trio" viewBox="0 0 64 64"><circle cx="32" cy="21.5" r="10"/><circle cx="21" cy="41" r="10"/><circle cx="43" cy="41" r="10"/></symbol>
+    <symbol id="g-flower" viewBox="0 0 64 64"><path fill-rule="evenodd" d="M32 17.65A11.5 11.5 0 1 1 46.35 32 11.5 11.5 0 1 1 32 46.35 11.5 11.5 0 1 1 17.65 32 11.5 11.5 0 1 1 32 17.65ZM32 23.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 1 0 0-17Z"/></symbol>
+    <symbol id="g-spark" viewBox="0 0 64 64"><path d="M31 9A22 22 0 0 1 9 31V21A12 12 0 0 0 21 9ZM55 31A22 22 0 0 1 33 9H43A12 12 0 0 0 55 21ZM33 55A22 22 0 0 1 55 33V43A12 12 0 0 0 43 55ZM9 33A22 22 0 0 1 31 55H21A12 12 0 0 0 9 43Z"/></symbol>
+    <symbol id="g-moons" viewBox="0 0 64 64"><path d="M12 14A18 18 0 0 1 12 50ZM52 50A18 18 0 0 1 52 14Z"/></symbol>
+    <symbol id="g-link" viewBox="0 0 64 64"><circle cx="21" cy="21" r="10"/><circle cx="43" cy="43" r="10"/><path d="M24.5 17.5 46.5 39.5 39.5 46.5 17.5 24.5Z"/></symbol>
+    <symbol id="g-dice" viewBox="0 0 64 64"><circle cx="19" cy="19" r="6.5"/><circle cx="45" cy="19" r="6.5"/><circle cx="32" cy="32" r="8"/><circle cx="19" cy="45" r="6.5"/><circle cx="45" cy="45" r="6.5"/></symbol>
+    <symbol id="g-half" viewBox="0 0 64 64"><path d="M41 11A21 21 0 0 0 41 53Z"/></symbol>
+    <symbol id="g-arcs" viewBox="0 0 64 64"><path d="M55 31A22 22 0 0 1 33 9H43A12 12 0 0 0 55 21ZM9 33A22 22 0 0 1 31 55H21A12 12 0 0 0 9 43Z"/></symbol>
+    <symbol id="g-split" viewBox="0 0 64 64"><path d="M32 29 16.44 13.44A22 22 0 0 1 47.56 13.44ZM35 32 50.56 16.44A22 22 0 0 1 50.56 47.56ZM32 35 47.56 50.56A22 22 0 0 1 16.44 50.56ZM29 32 13.44 47.56A22 22 0 0 1 13.44 16.44Z"/></symbol>
+    <symbol id="g-ring" viewBox="0 0 64 64"><path fill-rule="evenodd" d="M32 11a21 21 0 1 0 0 42 21 21 0 1 0 0-42Zm0 11a10 10 0 1 1 0 20 10 10 0 1 1 0-20Z"/></symbol>
+    <symbol id="g-checker" viewBox="0 0 64 64"><path d="M14 14h12v12H14zM38 14h12v12H38zM26 26h12v12H26zM14 38h12v12H14zM38 38h12v12H38z"/></symbol>
+    <symbol id="g-plus" viewBox="0 0 64 64"><path d="M26 11h12v15h15v12H38v15H26V38H11V26h15Z"/></symbol>
+    <symbol id="g-leaf" viewBox="0 0 64 64"><path d="M11 53V32a21 21 0 0 1 21-21h21v21a21 21 0 0 1-21 21Z"/></symbol>
+    <symbol id="g-arrow" viewBox="0 0 64 64"><path d="M36 12h8v8h-8zM44 20h8v8h-8zM4 28h56v8H4zM44 36h8v8h-8zM36 44h8v8h-8z"/></symbol>
+    <symbol id="g-gem" viewBox="0 0 64 64"><path d="M19 13h26l11 13H8ZM8 30h48L32 56Z"/></symbol>
+    <symbol id="g-icecream" viewBox="0 0 64 64"><circle cx="32" cy="23" r="13"/><path d="M19 33h26L32 57Z"/></symbol>
+    <symbol id="g-popsicle" viewBox="0 0 64 64"><path d="M24 8h16a8 8 0 0 1 8 8v26H16V16a8 8 0 0 1 8-8ZM28 46h8v12h-8Z"/></symbol>
+    <symbol id="g-acai" viewBox="0 0 64 64"><circle cx="23" cy="18" r="6"/><circle cx="33" cy="15" r="6"/><circle cx="42" cy="19" r="6"/><path d="M12 26h40l-6 30H18Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm5.25-4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"/></symbol>
+
+    <symbol id="logo-aws" viewBox="0 0 304 182">
+      <path fill="currentColor" d="M86.4,66.4c0,3.7,0.4,6.7,1.1,8.9c0.8,2.2,1.8,4.6,3.2,7.2c0.5,0.8,0.7,1.6,0.7,2.3c0,1-0.6,2-1.9,3l-6.3,4.2c-0.9,0.6-1.8,0.9-2.6,0.9c-1,0-2-0.5-3-1.4C76.2,90,75,88.4,74,86.8c-1-1.7-2-3.6-3.1-5.9c-7.8,9.2-17.6,13.8-29.4,13.8c-8.4,0-15.1-2.4-20-7.2c-4.9-4.8-7.4-11.2-7.4-19.2c0-8.5,3-15.4,9.1-20.6c6.1-5.2,14.2-7.8,24.5-7.8c3.4,0,6.9,0.3,10.6,0.8c3.7,0.5,7.5,1.3,11.5,2.2v-7.3c0-7.6-1.6-12.9-4.7-16c-3.2-3.1-8.6-4.6-16.3-4.6c-3.5,0-7.1,0.4-10.8,1.3c-3.7,0.9-7.3,2-10.8,3.4c-1.6,0.7-2.8,1.1-3.5,1.3c-0.7,0.2-1.2,0.3-1.6,0.3c-1.4,0-2.1-1-2.1-3.1v-4.9c0-1.6,0.2-2.8,0.7-3.5c0.5-0.7,1.4-1.4,2.8-2.1c3.5-1.8,7.7-3.3,12.6-4.5c4.9-1.3,10.1-1.9,15.6-1.9c11.9,0,20.6,2.7,26.2,8.1c5.5,5.4,8.3,13.6,8.3,24.6V66.4z M45.8,81.6c3.3,0,6.7-0.6,10.3-1.8c3.6-1.2,6.8-3.4,9.5-6.4c1.6-1.9,2.8-4,3.4-6.4c0.6-2.4,1-5.3,1-8.7v-4.2c-2.9-0.7-6-1.3-9.2-1.7c-3.2-0.4-6.3-0.6-9.4-0.6c-6.7,0-11.6,1.3-14.9,4c-3.3,2.7-4.9,6.5-4.9,11.5c0,4.7,1.2,8.2,3.7,10.6C37.7,80.4,41.2,81.6,45.8,81.6z M126.1,92.4c-1.8,0-3-0.3-3.8-1c-0.8-0.6-1.5-2-2.1-3.9L96.7,10.2c-0.6-2-0.9-3.3-0.9-4c0-1.6,0.8-2.5,2.4-2.5h9.8c1.9,0,3.2,0.3,3.9,1c0.8,0.6,1.4,2,2,3.9l16.8,66.2l15.6-66.2c0.5-2,1.1-3.3,1.9-3.9c0.8-0.6,2.2-1,4-1h8c1.9,0,3.2,0.3,4,1c0.8,0.6,1.5,2,1.9,3.9l15.8,67l17.3-67c0.6-2,1.3-3.3,2-3.9c0.8-0.6,2.1-1,3.9-1h9.3c1.6,0,2.5,0.8,2.5,2.5c0,0.5-0.1,1-0.2,1.6c-0.1,0.6-0.3,1.4-0.7,2.5l-24.1,77.3c-0.6,2-1.3,3.3-2.1,3.9c-0.8,0.6-2.1,1-3.8,1h-8.6c-1.9,0-3.2-0.3-4-1c-0.8-0.7-1.5-2-1.9-4L156,23l-15.4,64.4c-0.5,2-1.1,3.3-1.9,4c-0.8,0.7-2.2,1-4,1H126.1z M254.6,95.1c-5.2,0-10.4-0.6-15.4-1.8c-5-1.2-8.9-2.5-11.5-4c-1.6-0.9-2.7-1.9-3.1-2.8c-0.4-0.9-0.6-1.9-0.6-2.8v-5.1c0-2.1,0.8-3.1,2.3-3.1c0.6,0,1.2,0.1,1.8,0.3c0.6,0.2,1.5,0.6,2.5,1c3.4,1.5,7.1,2.7,11,3.5c4,0.8,7.9,1.2,11.9,1.2c6.3,0,11.2-1.1,14.6-3.3c3.4-2.2,5.2-5.4,5.2-9.5c0-2.8-0.9-5.1-2.7-7c-1.8-1.9-5.2-3.6-10.1-5.2L246,52c-7.3-2.3-12.7-5.7-16-10.2c-3.3-4.4-5-9.3-5-14.5c0-4.2,0.9-7.9,2.7-11.1c1.8-3.2,4.2-6,7.2-8.2c3-2.3,6.4-4,10.4-5.2c4-1.2,8.2-1.7,12.6-1.7c2.2,0,4.5,0.1,6.7,0.4c2.3,0.3,4.4,0.7,6.5,1.1c2,0.5,3.9,1,5.7,1.6c1.8,0.6,3.2,1.2,4.2,1.8c1.4,0.8,2.4,1.6,3,2.5c0.6,0.8,0.9,1.9,0.9,3.3v4.7c0,2.1-0.8,3.2-2.3,3.2c-0.8,0-2.1-0.4-3.8-1.2c-5.7-2.6-12.1-3.9-19.2-3.9c-5.7,0-10.2,0.9-13.3,2.8c-3.1,1.9-4.7,4.8-4.7,8.9c0,2.8,1,5.2,3,7.1c2,1.9,5.7,3.8,11,5.5l14.2,4.5c7.2,2.3,12.4,5.5,15.5,9.6c3.1,4.1,4.6,8.8,4.6,14c0,4.3-0.9,8.2-2.6,11.6c-1.8,3.4-4.2,6.4-7.3,8.8c-3.1,2.5-6.8,4.3-11.1,5.6C264.4,94.4,259.7,95.1,254.6,95.1z"/>
+      <path fill="#FF9900" fill-rule="evenodd" d="M273.5,143.7c-32.9,24.3-80.7,37.2-121.8,37.2c-57.6,0-109.5-21.3-148.7-56.7c-3.1-2.8-0.3-6.6,3.4-4.4c42.4,24.6,94.7,39.5,148.8,39.5c36.5,0,76.6-7.6,113.5-23.2C274.2,133.6,278.9,139.7,273.5,143.7z"/>
+      <path fill="#FF9900" fill-rule="evenodd" d="M287.2,128.1c-4.2-5.4-27.8-2.6-38.5-1.3c-3.2,0.4-3.7-2.4-0.8-4.5c18.8-13.2,49.7-9.4,53.3-5c3.6,4.5-1,35.4-18.6,50.2c-2.7,2.3-5.3,1.1-4.1-1.9C282.5,155.7,291.4,133.4,287.2,128.1z"/>
+    </symbol>
+  </svg>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="#topo" aria-label="AWS Student Builder Group at UFAC, voltar ao início">
+        <svg class="chip" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true">
+          <g fill="currentColor">
+            <rect x="2" y="1" width="5" height="1"/><rect x="2" y="7" width="5" height="1"/>
+            <rect x="1" y="2" width="1" height="5"/><rect x="7" y="2" width="1" height="5"/>
+          </g>
+          <g class="chip__pins" fill="currentColor">
+            <rect style="--i:0" x="2" y="0" width="1" height="1"/><rect style="--i:1" x="4" y="0" width="1" height="1"/><rect style="--i:2" x="6" y="0" width="1" height="1"/>
+            <rect style="--i:3" x="8" y="2" width="1" height="1"/><rect style="--i:4" x="8" y="4" width="1" height="1"/><rect style="--i:5" x="8" y="6" width="1" height="1"/>
+            <rect style="--i:6" x="6" y="8" width="1" height="1"/><rect style="--i:7" x="4" y="8" width="1" height="1"/><rect style="--i:8" x="2" y="8" width="1" height="1"/>
+            <rect style="--i:9" x="0" y="6" width="1" height="1"/><rect style="--i:10" x="0" y="4" width="1" height="1"/><rect style="--i:11" x="0" y="2" width="1" height="1"/>
+          </g>
+        </svg>
+        <span class="brand__text"><strong>AWS Student Builder Group</strong><span>at UFAC</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Seções do site">
+        <ul class="nav__list" id="menu">
+          <li><a href="#sobre"><span class="nav__idx">01</span>Sobre</a></li>
+          <li><a href="#programacao"><span class="nav__idx">02</span>Programação</a></li>
+          <li><a href="#convidados"><span class="nav__idx">03</span>Convidados</a></li>
+          <li><a href="#local"><span class="nav__idx">04</span>Local</a></li>
+          <li><a href="#grupo"><span class="nav__idx">05</span>Grupo</a></li>
+          <li><a href="#parceiros"><span class="nav__idx">06</span>Parceiros</a></li>
+          <li class="nav__cta-mobile"><a href="https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/events/317016378/" target="_blank" rel="noopener">Inscreva-se no Meetup</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary btn--sm header__cta" href="https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/events/317016378/" target="_blank" rel="noopener">
+        Inscreva-se
+        <svg class="btn__icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+      </a>
+
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-btn>
+        <span class="menu-btn__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="menu-btn__label">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="topo" aria-labelledby="titulo-evento">
+      <div class="container hero__grid">
+        <div class="hero__main">
+          <p class="hero__eyebrow">
+            <span class="pill-sq">Evento gratuito</span>
+            <span>18.12.2026</span>
+            <span>Rio Branco · AC</span>
+          </p>
+
+          <h1 class="hero__title" id="titulo-evento">
+            <span class="line" data-scramble>AWS Student</span>
+            <span class="line" data-scramble>Community Day</span>
+            <span class="line line--accent" data-scramble>Rio Branco - Acre</span>
+          </h1>
+
+          <p class="hero__band"><span>Universidade Federal do Acre - UFAC</span></p>
+
+          <div class="hero__info">
+            <p class="hero__date">18 de dezembro de 2026</p>
+            <p class="hero__meta">Sexta-feira <span aria-hidden="true">·</span> 07:30 às 17:00 <span aria-hidden="true">·</span> Anfiteatro Garibaldi Brasil</p>
+            <p class="hero__lead">Palestras, workshops e networking sobre nuvem, IA, desenvolvimento, segurança e carreira. Organizado pelo AWS Student Builder Group at UFAC, com apoio oficial da AWS.</p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/events/317016378/" target="_blank" rel="noopener">
+                Garantir minha vaga
+                <svg class="btn__icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#programacao">Ver programação</a>
+            </div>
+
+            <p class="hero__cal">
+              Salvar na agenda:
+              <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=AWS%20Student%20Community%20Day%20Rio%20Branco%20-%20Acre&amp;dates=20261218T123000Z/20261218T220000Z&amp;location=Anfiteatro%20Garibaldi%20Brasil%20-%20UFAC%2C%20Rodovia%20BR-364%2C%20Km%2004%2C%20Rio%20Branco%20-%20AC&amp;details=Inscri%C3%A7%C3%A3o%20gratuita%3A%20https%3A%2F%2Fwww.meetup.com%2Fpt-BR%2Faws-sbg-at-ufac-federal-university-of-acre%2Fevents%2F317016378%2F" target="_blank" rel="noopener">Google Agenda</a>
+              <span aria-hidden="true">/</span>
+              <a href="assets/files/aws-scd-rio-branco-2026.ics" download>Apple ou Outlook (.ics)</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Composição animada de quadradinhos. Os tiles abaixo são o estado inicial; o JavaScript anima a partir deles. -->
+        <div class="hero__art" aria-hidden="true">
+          <div class="compo compo--hero" data-compo data-fit=".hero__main" data-bias="tr" data-paint data-density=".45" data-interval="1200">
+            <span class="tile tile--pink" style="--r:0;--c:1" data-glyph="arcs"><svg viewBox="0 0 64 64"><use href="#g-arcs"/></svg></span>
+            <span class="tile tile--blue" style="--r:0;--c:3" data-glyph="trio"><svg viewBox="0 0 64 64"><use href="#g-trio"/></svg></span>
+            <span class="tile tile--green" style="--r:0;--c:5" data-glyph="spark"><svg viewBox="0 0 64 64"><use href="#g-spark"/></svg></span>
+            <span class="tile tile--green" style="--r:1;--c:2" data-glyph="split"><svg viewBox="0 0 64 64"><use href="#g-split"/></svg></span>
+            <span class="tile tile--orange" style="--r:1;--c:4" data-glyph="flower"><svg viewBox="0 0 64 64"><use href="#g-flower"/></svg></span>
+            <span class="tile tile--blue" style="--r:2;--c:1" data-glyph="link"><svg viewBox="0 0 64 64"><use href="#g-link"/></svg></span>
+            <span class="tile tile--pink" style="--r:2;--c:5" data-glyph="half"><svg viewBox="0 0 64 64"><use href="#g-half"/></svg></span>
+            <span class="tile tile--purple" style="--r:3;--c:0" data-glyph="dice"><svg viewBox="0 0 64 64"><use href="#g-dice"/></svg></span>
+            <span class="tile tile--green" style="--r:3;--c:4" data-glyph="ring"><svg viewBox="0 0 64 64"><use href="#g-ring"/></svg></span>
+            <span class="tile tile--orange" style="--r:4;--c:3" data-glyph="moons"><svg viewBox="0 0 64 64"><use href="#g-moons"/></svg></span>
+            <span class="tile tile--blue" style="--r:4;--c:5" data-glyph="dot"><svg viewBox="0 0 64 64"><use href="#g-dot"/></svg></span>
+            <span class="tile tile--pink" style="--r:5;--c:4" data-glyph="leaf"><svg viewBox="0 0 64 64"><use href="#g-leaf"/></svg></span>
+            <span class="tile tile--purple" style="--r:6;--c:5" data-glyph="checker"><svg viewBox="0 0 64 64"><use href="#g-checker"/></svg></span>
+          </div>
+          <p class="hero__hint">passe o mouse nos quadradinhos</p>
+        </div>
+      </div>
+
+      <div class="hero__strip">
+        <div class="container hero__strip-grid">
+          <div class="lockup">
+            <svg class="lockup__aws" viewBox="0 0 304 182" role="img" aria-label="AWS"><use href="#logo-aws"/></svg>
+            <span class="checker checker--anim" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="lockup__name">Student Builder Group</span>
+          </div>
+
+          <div class="countdown" data-countdown data-start="2026-12-18T07:30:00-05:00" data-end="2026-12-18T17:00:00-05:00">
+            <p class="countdown__label" data-countdown-label>Começa em</p>
+            <div class="countdown__clock" aria-hidden="true">
+              <span class="cd"><span class="cd__num" data-unit="d">--</span><span class="cd__lbl">dias</span></span>
+              <span class="cd__sep">:</span>
+              <span class="cd"><span class="cd__num" data-unit="h">--</span><span class="cd__lbl">horas</span></span>
+              <span class="cd__sep">:</span>
+              <span class="cd"><span class="cd__num" data-unit="m">--</span><span class="cd__lbl">min</span></span>
+              <span class="cd__sep">:</span>
+              <span class="cd"><span class="cd__num" data-unit="s">--</span><span class="cd__lbl">seg</span></span>
+            </div>
+            <p class="countdown__live" data-countdown-live hidden></p>
+            <p class="sr-only">O credenciamento abre em 18 de dezembro de 2026, às 07:30, horário do Acre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA ROLANTE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Computação em Nuvem</span><span class="tile tile--blue tile--sm"><svg viewBox="0 0 64 64"><use href="#g-trio"/></svg></span>
+          <span>Inteligência Artificial</span><span class="tile tile--purple tile--sm"><svg viewBox="0 0 64 64"><use href="#g-spark"/></svg></span>
+          <span>Desenvolvimento de Software</span><span class="tile tile--green tile--sm"><svg viewBox="0 0 64 64"><use href="#g-checker"/></svg></span>
+          <span>Segurança</span><span class="tile tile--orange tile--sm"><svg viewBox="0 0 64 64"><use href="#g-ring"/></svg></span>
+          <span>Carreira em Tech</span><span class="tile tile--pink tile--sm"><svg viewBox="0 0 64 64"><use href="#g-leaf"/></svg></span>
+          <span>Badge oficial AWS</span><span class="tile tile--blue tile--sm"><svg viewBox="0 0 64 64"><use href="#g-flower"/></svg></span>
+          <span>Networking</span><span class="tile tile--green tile--sm"><svg viewBox="0 0 64 64"><use href="#g-link"/></svg></span>
+          <span>Swags</span><span class="tile tile--orange tile--sm"><svg viewBox="0 0 64 64"><use href="#g-dice"/></svg></span>
+        </div>
+        <div class="marquee__group">
+          <span>Computação em Nuvem</span><span class="tile tile--blue tile--sm"><svg viewBox="0 0 64 64"><use href="#g-trio"/></svg></span>
+          <span>Inteligência Artificial</span><span class="tile tile--purple tile--sm"><svg viewBox="0 0 64 64"><use href="#g-spark"/></svg></span>
+          <span>Desenvolvimento de Software</span><span class="tile tile--green tile--sm"><svg viewBox="0 0 64 64"><use href="#g-checker"/></svg></span>
+          <span>Segurança</span><span class="tile tile--orange tile--sm"><svg viewBox="0 0 64 64"><use href="#g-ring"/></svg></span>
+          <span>Carreira em Tech</span><span class="tile tile--pink tile--sm"><svg viewBox="0 0 64 64"><use href="#g-leaf"/></svg></span>
+          <span>Badge oficial AWS</span><span class="tile tile--blue tile--sm"><svg viewBox="0 0 64 64"><use href="#g-flower"/></svg></span>
+          <span>Networking</span><span class="tile tile--green tile--sm"><svg viewBox="0 0 64 64"><use href="#g-link"/></svg></span>
+          <span>Swags</span><span class="tile tile--orange tile--sm"><svg viewBox="0 0 64 64"><use href="#g-dice"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 01 SOBRE ============ -->
+    <section class="section" id="sobre" aria-labelledby="titulo-sobre" style="--accent: var(--orange)">
+      <div class="container section__head">
+        <div class="section__intro">
+          <p class="eyebrow reveal">01 · Sobre o evento</p>
+          <h2 class="section__title reveal" id="titulo-sobre" data-scramble>Bem-vindo ao Student Community Day Rio Branco 2026</h2>
+          <div class="section__text reveal">
+            <p>O AWS Student Community Day (SCD) é a nossa conferência anual de um dia inteiro, organizada por líderes estudantis do AWS Student Builder Group at UFAC, com apoio oficial da Amazon Web Services (AWS).</p>
+            <p>Prepare-se para um dia imersivo de aprendizado, conexões e prática em computação em nuvem, pensado para estudantes, desenvolvedores e entusiastas de tecnologia do Acre.</p>
+          </div>
+        </div>
+        <div class="section__art" aria-hidden="true">
+          <div class="compo compo--small" data-compo data-density=".6" data-interval="2400">
+            <span class="tile tile--orange" style="--r:0;--c:1" data-glyph="spark"><svg viewBox="0 0 64 64"><use href="#g-spark"/></svg></span>
+            <span class="tile tile--blue" style="--r:0;--c:3" data-glyph="trio"><svg viewBox="0 0 64 64"><use href="#g-trio"/></svg></span>
+            <span class="tile tile--green" style="--r:1;--c:2" data-glyph="dice"><svg viewBox="0 0 64 64"><use href="#g-dice"/></svg></span>
+            <span class="tile tile--purple" style="--r:2;--c:1" data-glyph="flower"><svg viewBox="0 0 64 64"><use href="#g-flower"/></svg></span>
+            <span class="tile tile--pink" style="--r:2;--c:3" data-glyph="half"><svg viewBox="0 0 64 64"><use href="#g-half"/></svg></span>
+            <span class="tile tile--blue" style="--r:3;--c:0" data-glyph="ring"><svg viewBox="0 0 64 64"><use href="#g-ring"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <h3 class="subhead reveal">O que esperar</h3>
+        <ul class="cards">
+          <li class="card reveal" style="--d:0; --accent: var(--blue)">
+            <span class="tile tile--blue tile--md card__tile" data-hover-swap><svg viewBox="0 0 64 64"><use href="#g-trio"/></svg></span>
+            <span class="tag">3+ trilhas</span>
+            <h4 class="card__title">Palestras e painéis técnicos</h4>
+            <p>Mais de 3 trilhas abordando Computação em Nuvem, Inteligência Artificial, Desenvolvimento de Software, Segurança e Carreira em Tech.</p>
+          </li>
+          <li class="card reveal" style="--d:1; --accent: var(--purple)">
+            <span class="tile tile--purple tile--md card__tile" data-hover-swap><svg viewBox="0 0 64 64"><use href="#g-flower"/></svg></span>
+            <span class="tag">Credly</span>
+            <h4 class="card__title">Badge oficial AWS e certificado</h4>
+            <p>Todos os participantes credenciados recebem a AWS Student Community Day Participant Badge oficial (via Credly), além de certificado de horas complementares.</p>
+          </li>
+          <li class="card reveal" style="--d:2; --accent: var(--green)">
+            <span class="tile tile--green tile--md card__tile" data-hover-swap><svg viewBox="0 0 64 64"><use href="#g-link"/></svg></span>
+            <span class="tag">Comunidade</span>
+            <h4 class="card__title">Networking, swag e coffee break</h4>
+            <p>Um momento para trocar experiências com profissionais do mercado local e com a comunidade AWS, com sorteio de brindes exclusivos (swags) e coffee break gratuito.</p>
+          </li>
+        </ul>
+
+        <h3 class="subhead reveal">Trilhas e temas</h3>
+        <ul class="tracks">
+          <li class="track reveal" style="--d:0">
+            <span class="tile tile--blue track__tile" data-hover-swap><svg viewBox="0 0 64 64"><use href="#g-trio"/></svg></span>
+            <span class="track__name">Computação em Nuvem</span>
+          </li>
+          <li class="track reveal" style="--d:1">
+            <span class="tile tile--purple track__tile" data-hover-swap><svg viewBox="0 0 64 64"><use href="#g-spark"/></svg></span>
+            <span class="track__name">Inteligência Artificial</span>
+          </li>
+          <li class="track reveal" style="--d:2">
+            <span class="tile tile--green track__tile" data-hover-swap><svg viewBox="0 0 64 64"><use href="#g-checker"/></svg></span>
+            <span class="track__name">Desenvolvi&shy;mento de Software</span>
+          </li>
+          <li class="track reveal" style="--d:3">
+            <span class="tile tile--orange track__tile" data-hover-swap><svg viewBox="0 0 64 64"><use href="#g-ring"/></svg></span>
+            <span class="track__name">Segurança</span>
+          </li>
+          <li class="track reveal" style="--d:4">
+            <span class="tile tile--pink track__tile" data-hover-swap><svg viewBox="0 0 64 64"><use href="#g-leaf"/></svg></span>
+            <span class="track__name">Carreira em Tech</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ NÚMEROS ============ -->
+    <section class="stats" aria-label="O evento em números">
+      <div class="container">
+      <div class="stats__grid">
+        <div class="stat reveal" style="--d:0; --accent: var(--orange)">
+          <p class="stat__num"><span data-count="1" data-pad="2">01</span></p>
+          <p class="stat__label">dia inteiro de conteúdo, das 07:30 às 17:00</p>
+        </div>
+        <div class="stat reveal" style="--d:1; --accent: var(--green)">
+          <p class="stat__num"><span data-count="3" data-pad="2">03</span><small>+</small></p>
+          <p class="stat__label">trilhas técnicas e de carreira</p>
+        </div>
+        <div class="stat reveal" style="--d:2; --accent: var(--blue)">
+          <p class="stat__num"><span data-count="5" data-pad="2">05</span></p>
+          <p class="stat__label">sessões entre palestras, workshops e painel</p>
+        </div>
+        <div class="stat reveal" style="--d:3; --accent: var(--pink)">
+          <p class="stat__num"><small>R$</small><span data-count="0">0</span></p>
+          <p class="stat__label">para participar, com badge e certificado</p>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 PROGRAMAÇÃO ============ -->
+    <!-- Para atualizar: edite título e horários de cada <li>. data-start e data-end (HH:MM, horário do Acre) controlam o destaque "agora" no dia do evento. -->
+    <section class="section" id="programacao" aria-labelledby="titulo-programacao" style="--accent: var(--blue)">
+      <div class="container section__head">
+        <div class="section__intro">
+          <p class="eyebrow reveal">02 · Programação</p>
+          <h2 class="section__title reveal" id="titulo-programacao" data-scramble>Programação do dia</h2>
+          <div class="section__text reveal">
+            <p>Sexta-feira, 18 de dezembro, no Anfiteatro Garibaldi Brasil. Horários no fuso do Acre (UTC−5).</p>
+          </div>
+          <p class="notice reveal"><span class="notice__dot" aria-hidden="true"></span>Programação preliminar, sujeita a atualizações.</p>
+        </div>
+        <div class="section__art" aria-hidden="true">
+          <div class="compo compo--small" data-compo data-density=".6" data-interval="2600">
+            <span class="tile tile--blue" style="--r:0;--c:1" data-glyph="dot"><svg viewBox="0 0 64 64"><use href="#g-dot"/></svg></span>
+            <span class="tile tile--green" style="--r:0;--c:3" data-glyph="checker"><svg viewBox="0 0 64 64"><use href="#g-checker"/></svg></span>
+            <span class="tile tile--orange" style="--r:1;--c:0" data-glyph="spark"><svg viewBox="0 0 64 64"><use href="#g-spark"/></svg></span>
+            <span class="tile tile--purple" style="--r:1;--c:2" data-glyph="flower"><svg viewBox="0 0 64 64"><use href="#g-flower"/></svg></span>
+            <span class="tile tile--pink" style="--r:2;--c:3" data-glyph="dice"><svg viewBox="0 0 64 64"><use href="#g-dice"/></svg></span>
+            <span class="tile tile--blue" style="--r:3;--c:2" data-glyph="moons"><svg viewBox="0 0 64 64"><use href="#g-moons"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="daybar reveal" data-daybar aria-hidden="true"></div>
+
+        <ol class="agenda" data-agenda data-date="2026-12-18">
+          <li class="agenda__item reveal" data-start="07:30" data-end="07:45" data-type="credenciamento">
+            <p class="agenda__time"><time datetime="2026-12-18T07:30-05:00">07:30</time><span>– 07:45</span></p>
+            <p class="agenda__type"><span class="tile tile--green tile--xs"><svg viewBox="0 0 64 64"><use href="#g-checker"/></svg></span>Credenciamento</p>
+            <div class="agenda__body"><h3 class="agenda__title">Credenciamento e recepção</h3></div>
+            <p class="agenda__dur">15 min</p>
+          </li>
+          <li class="agenda__item reveal" data-start="07:45" data-end="08:15" data-type="abertura">
+            <p class="agenda__time"><time datetime="2026-12-18T07:45-05:00">07:45</time><span>– 08:15</span></p>
+            <p class="agenda__type"><span class="tile tile--orange tile--xs"><svg viewBox="0 0 64 64"><use href="#g-spark"/></svg></span>Abertura</p>
+            <div class="agenda__body"><h3 class="agenda__title">Abertura oficial: Comunidade AWS no Acre</h3></div>
+            <p class="agenda__dur">30 min</p>
+          </li>
+          <li class="agenda__item reveal" data-start="08:15" data-end="09:15" data-type="palestra">
+            <p class="agenda__time"><time datetime="2026-12-18T08:15-05:00">08:15</time><span>– 09:15</span></p>
+            <p class="agenda__type"><span class="tile tile--blue tile--xs"><svg viewBox="0 0 64 64"><use href="#g-dot"/></svg></span>Palestra</p>
+            <div class="agenda__body"><h3 class="agenda__title">Palestra 1</h3><p class="agenda__tbd">Tema e palestrante a definir</p></div>
+            <p class="agenda__dur">1 h</p>
+          </li>
+          <li class="agenda__item agenda__item--break reveal" data-start="09:15" data-end="09:45" data-type="pausa">
+            <p class="agenda__time"><time datetime="2026-12-18T09:15-05:00">09:15</time><span>– 09:45</span></p>
+            <p class="agenda__type"><span class="tile tile--mute tile--xs"><svg viewBox="0 0 64 64"><use href="#g-ring"/></svg></span>Intervalo</p>
+            <div class="agenda__body"><h3 class="agenda__title">Coffee break e networking</h3></div>
+            <p class="agenda__dur">30 min</p>
+          </li>
+          <li class="agenda__item reveal" data-start="09:45" data-end="10:45" data-type="palestra">
+            <p class="agenda__time"><time datetime="2026-12-18T09:45-05:00">09:45</time><span>– 10:45</span></p>
+            <p class="agenda__type"><span class="tile tile--blue tile--xs"><svg viewBox="0 0 64 64"><use href="#g-dot"/></svg></span>Palestra</p>
+            <div class="agenda__body"><h3 class="agenda__title">Palestra 2</h3><p class="agenda__tbd">Tema e palestrante a definir</p></div>
+            <p class="agenda__dur">1 h</p>
+          </li>
+          <li class="agenda__item agenda__item--break reveal" data-start="10:45" data-end="11:15" data-type="pausa">
+            <p class="agenda__time"><time datetime="2026-12-18T10:45-05:00">10:45</time><span>– 11:15</span></p>
+            <p class="agenda__type"><span class="tile tile--mute tile--xs"><svg viewBox="0 0 64 64"><use href="#g-ring"/></svg></span>Intervalo</p>
+            <div class="agenda__body"><h3 class="agenda__title">Coffee break e networking</h3></div>
+            <p class="agenda__dur">30 min</p>
+          </li>
+          <li class="agenda__item reveal" data-start="11:15" data-end="12:15" data-type="workshop">
+            <p class="agenda__time"><time datetime="2026-12-18T11:15-05:00">11:15</time><span>– 12:15</span></p>
+            <p class="agenda__type"><span class="tile tile--purple tile--xs"><svg viewBox="0 0 64 64"><use href="#g-flower"/></svg></span>Palestra / Workshop</p>
+            <div class="agenda__body"><h3 class="agenda__title">Palestra 3 / Workshop</h3><p class="agenda__tbd">Tema e palestrante a definir</p></div>
+            <p class="agenda__dur">1 h</p>
+          </li>
+          <li class="agenda__item agenda__item--break reveal" data-start="12:15" data-end="14:15" data-type="almoco">
+            <p class="agenda__time"><time datetime="2026-12-18T12:15-05:00">12:15</time><span>– 14:15</span></p>
+            <p class="agenda__type"><span class="tile tile--mute tile--xs"><svg viewBox="0 0 64 64"><use href="#g-half"/></svg></span>Almoço</p>
+            <div class="agenda__body"><h3 class="agenda__title">Intervalo para almoço</h3></div>
+            <p class="agenda__dur">2 h</p>
+          </li>
+          <li class="agenda__item reveal" data-start="14:15" data-end="15:15" data-type="workshop">
+            <p class="agenda__time"><time datetime="2026-12-18T14:15-05:00">14:15</time><span>– 15:15</span></p>
+            <p class="agenda__type"><span class="tile tile--purple tile--xs"><svg viewBox="0 0 64 64"><use href="#g-flower"/></svg></span>Palestra / Workshop</p>
+            <div class="agenda__body"><h3 class="agenda__title">Palestra 4 / Workshop</h3><p class="agenda__tbd">Tema e palestrante a definir</p></div>
+            <p class="agenda__dur">1 h</p>
+          </li>
+          <li class="agenda__item reveal" data-start="15:15" data-end="15:45" data-type="sorteio">
+            <p class="agenda__time"><time datetime="2026-12-18T15:15-05:00">15:15</time><span>– 15:45</span></p>
+            <p class="agenda__type"><span class="tile tile--pink tile--xs"><svg viewBox="0 0 64 64"><use href="#g-dice"/></svg></span>Sorteio</p>
+            <div class="agenda__body"><h3 class="agenda__title">Coffee break e sorteio de brindes (swags AWS)</h3><p class="agenda__note">+ prêmios da AcreBom: 10 picolés, 1 kg de sorvete e 1 açaí M</p></div>
+            <p class="agenda__dur">30 min</p>
+          </li>
+          <li class="agenda__item reveal" data-start="15:45" data-end="16:45" data-type="painel">
+            <p class="agenda__time"><time datetime="2026-12-18T15:45-05:00">15:45</time><span>– 16:45</span></p>
+            <p class="agenda__type"><span class="tile tile--orange tile--xs"><svg viewBox="0 0 64 64"><use href="#g-moons"/></svg></span>Painel</p>
+            <div class="agenda__body"><h3 class="agenda__title">Painel de carreira e mercado de tecnologia</h3><p class="agenda__tbd">Convidados a definir</p></div>
+            <p class="agenda__dur">1 h</p>
+          </li>
+          <li class="agenda__item reveal" data-start="16:45" data-end="17:00" data-type="encerramento">
+            <p class="agenda__time"><time datetime="2026-12-18T16:45-05:00">16:45</time><span>– 17:00</span></p>
+            <p class="agenda__type"><span class="tile tile--green tile--xs"><svg viewBox="0 0 64 64"><use href="#g-trio"/></svg></span>Encerramento</p>
+            <div class="agenda__body"><h3 class="agenda__title">Encerramento e foto oficial</h3></div>
+            <p class="agenda__dur">15 min</p>
+          </li>
+        </ol>
+
+        <aside class="bring reveal" aria-labelledby="titulo-levar">
+          <div class="bring__art" aria-hidden="true">
+            <div class="qr" data-qr></div>
+          </div>
+          <div class="bring__text">
+            <p class="eyebrow">O que levar</p>
+            <h3 id="titulo-levar" class="bring__title">Celular carregado</h3>
+            <p>Vamos usar QR Codes durante o evento para o resgate da sua Badge da AWS e para o acesso ao <a href="https://builder.aws.com?inviteId=69c9de5c-0a1f-47e2-af03-70bd1bd4c20f" target="_blank" rel="noopener">AWS Builder Center</a>. Crie sua conta antes de chegar e ganhe tempo no credenciamento.</p>
+            <a class="btn btn--ghost btn--sm bring__btn" href="https://builder.aws.com?inviteId=69c9de5c-0a1f-47e2-af03-70bd1bd4c20f" target="_blank" rel="noopener">
+              Criar conta no AWS Builder Center
+              <svg class="btn__icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ 03 CONVIDADOS ============ -->
+    <section class="section" id="convidados" aria-labelledby="titulo-convidados" style="--accent: var(--purple)">
+      <div class="container section__head">
+        <div class="section__intro">
+          <p class="eyebrow reveal">03 · Convidados</p>
+          <h2 class="section__title reveal" id="titulo-convidados" data-scramble>Nossos convidados</h2>
+          <div class="section__text reveal">
+            <p>Os convidados e os temas das palestras serão anunciados em breve. Acompanhe o evento no Meetup para receber as novidades.</p>
+          </div>
+        </div>
+        <div class="section__art" aria-hidden="true">
+          <div class="compo compo--small" data-compo data-density=".6" data-interval="2200">
+            <span class="tile tile--purple" style="--r:0;--c:1" data-glyph="moons"><svg viewBox="0 0 64 64"><use href="#g-moons"/></svg></span>
+            <span class="tile tile--pink" style="--r:0;--c:3" data-glyph="leaf"><svg viewBox="0 0 64 64"><use href="#g-leaf"/></svg></span>
+            <span class="tile tile--blue" style="--r:1;--c:2" data-glyph="split"><svg viewBox="0 0 64 64"><use href="#g-split"/></svg></span>
+            <span class="tile tile--green" style="--r:2;--c:1" data-glyph="trio"><svg viewBox="0 0 64 64"><use href="#g-trio"/></svg></span>
+            <span class="tile tile--orange" style="--r:3;--c:2" data-glyph="arcs"><svg viewBox="0 0 64 64"><use href="#g-arcs"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <!--
+          COMO ADICIONAR UM CONVIDADO CONFIRMADO
+          1. Coloque a foto (quadrada, 600×600, JPG ou WebP) em assets/img/speakers/
+          2. Troque o <li class="speaker speaker--tba"> do horário correspondente por este modelo:
+
+          <li class="speaker reveal" style="--accent: var(--blue)">
+            <div class="speaker__media">
+              <img src="assets/img/speakers/nome-sobrenome.jpg" alt="Foto de Nome Sobrenome" width="600" height="600" loading="lazy" decoding="async">
+            </div>
+            <div class="speaker__body">
+              <p class="speaker__slot">Palestra 1 · 08:15</p>
+              <h3 class="speaker__name">Nome Sobrenome</h3>
+              <p class="speaker__role">Cargo · Empresa</p>
+              <p class="speaker__talk">Título da palestra</p>
+              <p class="speaker__bio">Mini bio de duas ou três linhas.</p>
+              <a class="speaker__link" href="https://www.linkedin.com/in/usuario" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </li>
+        -->
+        <ul class="speakers">
+          <li class="speaker speaker--tba reveal" style="--d:0; --accent: var(--blue)">
+            <div class="speaker__media"><div class="pixel-q" data-pixel-q data-color="blue" aria-hidden="true"><span class="pixel-q__fallback">?</span></div></div>
+            <div class="speaker__body">
+              <p class="speaker__slot">Palestra 1 · 08:15</p>
+              <h3 class="speaker__name" data-scramble-loop>Convidado a anunciar</h3>
+              <p class="speaker__role">Tema a definir</p>
+            </div>
+          </li>
+          <li class="speaker speaker--tba reveal" style="--d:1; --accent: var(--green)">
+            <div class="speaker__media"><div class="pixel-q" data-pixel-q data-color="green" aria-hidden="true"><span class="pixel-q__fallback">?</span></div></div>
+            <div class="speaker__body">
+              <p class="speaker__slot">Palestra 2 · 09:45</p>
+              <h3 class="speaker__name" data-scramble-loop>Convidado a anunciar</h3>
+              <p class="speaker__role">Tema a definir</p>
+            </div>
+          </li>
+          <li class="speaker speaker--tba reveal" style="--d:2; --accent: var(--purple)">
+            <div class="speaker__media"><div class="pixel-q" data-pixel-q data-color="purple" aria-hidden="true"><span class="pixel-q__fallback">?</span></div></div>
+            <div class="speaker__body">
+              <p class="speaker__slot">Palestra 3 / Workshop · 11:15</p>
+              <h3 class="speaker__name" data-scramble-loop>Convidado a anunciar</h3>
+              <p class="speaker__role">Tema a definir</p>
+            </div>
+          </li>
+          <li class="speaker speaker--tba reveal" style="--d:3; --accent: var(--orange)">
+            <div class="speaker__media"><div class="pixel-q" data-pixel-q data-color="orange" aria-hidden="true"><span class="pixel-q__fallback">?</span></div></div>
+            <div class="speaker__body">
+              <p class="speaker__slot">Palestra 4 / Workshop · 14:15</p>
+              <h3 class="speaker__name" data-scramble-loop>Convidado a anunciar</h3>
+              <p class="speaker__role">Tema a definir</p>
+            </div>
+          </li>
+          <li class="speaker speaker--tba reveal" style="--d:4; --accent: var(--pink)">
+            <div class="speaker__media"><div class="pixel-q" data-pixel-q data-color="pink" aria-hidden="true"><span class="pixel-q__fallback">?</span></div></div>
+            <div class="speaker__body">
+              <p class="speaker__slot">Painel de carreira · 15:45</p>
+              <h3 class="speaker__name" data-scramble-loop>Convidados a anunciar</h3>
+              <p class="speaker__role">Mercado de tecnologia</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 04 LOCAL ============ -->
+    <section class="section" id="local" aria-labelledby="titulo-local" style="--accent: var(--green)">
+      <div class="container local">
+        <div class="local__info">
+          <p class="eyebrow reveal">04 · Local</p>
+          <h2 class="section__title reveal" id="titulo-local" data-scramble>Anfiteatro Garibaldi Brasil</h2>
+          <address class="local__address reveal">
+            <strong>Universidade Federal do Acre (UFAC)</strong>
+            Rodovia BR-364, Km 04, Distrito Industrial<br>
+            Rio Branco - AC
+          </address>
+          <div class="local__actions reveal">
+            <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Universidade%20Federal%20do%20Acre%2C%20Rio%20Branco%20-%20AC" target="_blank" rel="noopener">
+              Traçar rota
+              <svg class="btn__icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Universidade%20Federal%20do%20Acre%2C%20Rio%20Branco%20-%20AC" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          </div>
+          <pre class="ascii reveal" aria-hidden="true"><span style="--i:0"> _   _ _____ _    ____ </span><span style="--i:1">| | | |  ___/ \  / ___|</span><span style="--i:2">| | | | |_ / _ \| |    </span><span style="--i:3">| |_| |  _/ ___ \ |___ </span><span style="--i:4"> \___/|_|/_/   \_\____|</span></pre>
+        </div>
+        <!-- O Google Maps só é carregado quando a pessoa clica: é o item mais pesado da página -->
+        <div class="local__map reveal" data-map data-src="https://maps.google.com/maps?q=Universidade%20Federal%20do%20Acre%2C%20Rio%20Branco%20-%20AC&amp;z=15&amp;output=embed" data-title="Mapa da Universidade Federal do Acre, em Rio Branco">
+          <svg class="mapart" viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <pattern id="map-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#17181c"/></pattern>
+            </defs>
+            <rect width="640" height="440" fill="#0a0a0c"/>
+            <rect width="640" height="440" fill="url(#map-grid)"/>
+            <path fill="#0e2414" d="M160 128h160v-32h64v64h32v96h-64v32H192v-32h-64v-96h32z"/>
+            <path fill="#0b1b2e" d="M448 320h64v32h-32v32h-96v-32h64z"/>
+            <g fill="#16171b">
+              <rect x="480" y="32" width="40" height="24"/><rect x="528" y="32" width="40" height="24"/><rect x="576" y="32" width="48" height="24"/>
+              <rect x="512" y="64" width="40" height="24"/><rect x="560" y="64" width="64" height="24"/><rect x="544" y="96" width="80" height="24"/>
+              <rect x="32" y="352" width="56" height="32"/><rect x="96" y="368" width="48" height="32"/><rect x="32" y="392" width="56" height="32"/>
+            </g>
+            <g fill="none" stroke="#25262b" stroke-linejoin="round">
+              <path d="M0 236 160 300l144 48 336-24" stroke-width="10"/>
+              <path d="M392 0 296 132" stroke-width="6"/>
+              <path d="M440 -10 620 450" stroke-width="18"/>
+            </g>
+            <path d="M440 -10 620 450" fill="none" stroke="#3b3c42" stroke-width="2" stroke-dasharray="10 12"/>
+            <g class="mapart__labels">
+              <text x="502" y="170" transform="rotate(68.6 502 170)">BR-364</text>
+              <text x="24" y="226" transform="rotate(21.8 24 226)">Estr. Dias Martins</text>
+              <text x="482" y="140">Conj. Tucumã</text>
+              <text x="398" y="408">Parque do Ipê</text>
+              <text x="176" y="122">Campus UFAC</text>
+            </g>
+          </svg>
+          <span class="mapart__pin" aria-hidden="true"><span class="tile tile--green tile--sm"><svg viewBox="0 0 64 64"><use href="#g-dot"/></svg></span></span>
+          <button class="btn btn--primary btn--sm map__load" type="button" data-map-load>
+            Carregar mapa interativo
+            <svg class="btn__icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+          </button>
+          <span class="local__coords" aria-hidden="true">9°57′17″S 67°51′52″W</span>
+          <span class="local__corner tile tile--green tile--sm" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-dot"/></svg></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 GRUPO ============ -->
+    <section class="section" id="grupo" aria-labelledby="titulo-grupo" style="--accent: var(--pink)">
+      <div class="container grupo">
+        <div class="grupo__text">
+          <p class="eyebrow reveal">05 · Quem organiza</p>
+          <h2 class="section__title reveal" id="titulo-grupo" data-scramble>AWS Student Builder Group at Federal University of Acre</h2>
+          <div class="section__text reveal">
+            <p>Somos a comunidade estudantil da Universidade Federal do Acre que faz parte do programa AWS Student Builder Groups. Organizamos encontros, workshops e eventos para quem quer aprender computação em nuvem na prática e trocar experiências com outros builders do Acre.</p>
+            <p class="grupo__team">Organização: Dayan, Bruna Soares Silva e equipe de líderes estudantis.</p>
+          </div>
+          <div class="grupo__actions reveal">
+            <a class="btn btn--primary" href="https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/" target="_blank" rel="noopener">
+              Seguir o grupo no Meetup
+              <svg class="btn__icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="grupo__stage reveal" aria-hidden="true">
+          <div class="compo compo--stage" data-compo data-density=".5" data-interval="1800" data-keep-center></div>
+          <!-- Logo do grupo (chip) em grade 9×9; os pinos piscam em sequência -->
+          <div class="chipbig">
+            <i style="grid-area: 2 / 3 / 3 / 8"></i>
+            <i style="grid-area: 8 / 3 / 9 / 8"></i>
+            <i style="grid-area: 3 / 2 / 8 / 3"></i>
+            <i style="grid-area: 3 / 8 / 8 / 9"></i>
+            <i class="pin" style="--i:0; grid-area: 1 / 3"></i>
+            <i class="pin" style="--i:1; grid-area: 1 / 5"></i>
+            <i class="pin" style="--i:2; grid-area: 1 / 7"></i>
+            <i class="pin" style="--i:3; grid-area: 3 / 9"></i>
+            <i class="pin" style="--i:4; grid-area: 5 / 9"></i>
+            <i class="pin" style="--i:5; grid-area: 7 / 9"></i>
+            <i class="pin" style="--i:6; grid-area: 9 / 7"></i>
+            <i class="pin" style="--i:7; grid-area: 9 / 5"></i>
+            <i class="pin" style="--i:8; grid-area: 9 / 3"></i>
+            <i class="pin" style="--i:9; grid-area: 7 / 1"></i>
+            <i class="pin" style="--i:10; grid-area: 5 / 1"></i>
+            <i class="pin" style="--i:11; grid-area: 3 / 1"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 PARCEIROS ============ -->
+    <!--
+      COMO ADICIONAR UM PARCEIRO
+      1. Logo (PNG com fundo transparente ou SVG) em assets/img/partners/nome-do-parceiro.png
+      2. Copie um <li class="partner"> para dentro do bloco da cota certa (data-tier).
+         Se a cota ainda não tem bloco, copie um bloco <div class="tier"> inteiro e troque data-tier e o título.
+      3. Atualize o número de parceiros da cota na lista "tiers" logo abaixo (tier-chip__count).
+      Cotas, da maior para a menor: diamante, platinum, esmeralda, ouro, prata, bronze.
+    -->
+    <section class="section" id="parceiros" aria-labelledby="titulo-parceiros" style="--accent: var(--t-diamante)">
+      <div class="container section__head">
+        <div class="section__intro">
+          <p class="eyebrow reveal">06 · Parceiros</p>
+          <h2 class="section__title reveal" id="titulo-parceiros" data-scramble>Quem apoia o evento</h2>
+          <div class="section__text reveal">
+            <p>O Student Community Day acontece graças a empresas e instituições que acreditam na comunidade de tecnologia do Acre. Conheça os parceiros desta edição.</p>
+          </div>
+        </div>
+        <div class="section__art" aria-hidden="true">
+          <div class="compo compo--small" data-compo data-density=".6" data-interval="2500">
+            <span class="tile tile--blue" style="--r:0;--c:1" data-glyph="gem"><svg viewBox="0 0 64 64"><use href="#g-gem"/></svg></span>
+            <span class="tile tile--green" style="--r:0;--c:3" data-glyph="trio"><svg viewBox="0 0 64 64"><use href="#g-trio"/></svg></span>
+            <span class="tile tile--orange" style="--r:1;--c:2" data-glyph="flower"><svg viewBox="0 0 64 64"><use href="#g-flower"/></svg></span>
+            <span class="tile tile--pink" style="--r:2;--c:1" data-glyph="icecream"><svg viewBox="0 0 64 64"><use href="#g-icecream"/></svg></span>
+            <span class="tile tile--purple" style="--r:3;--c:2" data-glyph="spark"><svg viewBox="0 0 64 64"><use href="#g-spark"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <h3 class="subhead reveal">Cotas de patrocínio</h3>
+        <ol class="tiers reveal">
+          <li class="tier-chip" style="--tier: var(--t-diamante)">
+            <span class="tile tile--tier tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-gem"/></svg></span>
+            <span class="tier-chip__name">Diamante</span>
+            <span class="pips" data-level="6" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="tier-chip__count">2 parceiros</span>
+          </li>
+          <li class="tier-chip" style="--tier: var(--t-platinum)">
+            <span class="tile tile--tier tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-gem"/></svg></span>
+            <span class="tier-chip__name">Platinum</span>
+            <span class="pips" data-level="5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="tier-chip__count is-open">Vaga aberta</span>
+          </li>
+          <li class="tier-chip" style="--tier: var(--t-esmeralda)">
+            <span class="tile tile--tier tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-gem"/></svg></span>
+            <span class="tier-chip__name">Esmeralda</span>
+            <span class="pips" data-level="4" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="tier-chip__count is-open">Vaga aberta</span>
+          </li>
+          <li class="tier-chip" style="--tier: var(--t-ouro)">
+            <span class="tile tile--tier tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-gem"/></svg></span>
+            <span class="tier-chip__name">Ouro</span>
+            <span class="pips" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="tier-chip__count is-open">Vaga aberta</span>
+          </li>
+          <li class="tier-chip" style="--tier: var(--t-prata)">
+            <span class="tile tile--tier tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-gem"/></svg></span>
+            <span class="tier-chip__name">Prata</span>
+            <span class="pips" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="tier-chip__count is-open">Vaga aberta</span>
+          </li>
+          <li class="tier-chip" style="--tier: var(--t-bronze)">
+            <span class="tile tile--tier tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-gem"/></svg></span>
+            <span class="tier-chip__name">Bronze</span>
+            <span class="pips" data-level="1" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="tier-chip__count">1 parceiro</span>
+          </li>
+        </ol>
+
+        <!-- Cota Diamante -->
+        <div class="tier" data-tier="diamante" style="--tier: var(--t-diamante)">
+          <h3 class="tier__title reveal">
+            <span class="tile tile--tier tile--sm" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-gem"/></svg></span>
+            Parceiro Diamante
+            <span class="pips" data-level="6" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </h3>
+          <ul class="partners partners--lg">
+            <li class="partner reveal" style="--d:0">
+              <div class="partner__logo">
+                <svg class="partner__aws" viewBox="0 0 304 182" role="img" aria-label="Logo da Amazon Web Services"><use href="#logo-aws"/></svg>
+              </div>
+              <div class="partner__body">
+                <p class="partner__kind">Computação em nuvem</p>
+                <h4 class="partner__name">Amazon Web Services (AWS)</h4>
+                <p class="partner__desc">Plataforma de nuvem da Amazon. Em vez de comprar e manter servidores, empresas e estudantes usam pela internet recursos como máquinas virtuais, bancos de dados, armazenamento e inteligência artificial, pagando só pelo que usam.</p>
+                <p class="partner__role"><strong>No evento:</strong> apoio oficial pelo programa AWS Student Builder Groups, com a badge oficial da AWS e os swags.</p>
+                <a class="partner__ig" href="https://www.instagram.com/amazonwebservices/" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg>
+                  <span>@amazonwebservices</span>
+                  <svg class="partner__ig-arrow" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+                </a>
+              </div>
+            </li>
+            <li class="partner reveal" style="--d:1">
+              <div class="partner__logo">
+                <img class="partner__img" src="assets/img/partners/ufac.png" alt="Logo da Universidade Federal do Acre" width="480" height="145" loading="lazy" decoding="async">
+              </div>
+              <div class="partner__body">
+                <p class="partner__kind">Universidade pública</p>
+                <h4 class="partner__name">Universidade Federal do Acre (UFAC)</h4>
+                <p class="partner__desc">Universidade pública e gratuita do Acre, com sede em Rio Branco. Oferece cursos de graduação e pós-graduação e desenvolve projetos de pesquisa e extensão.</p>
+                <p class="partner__role"><strong>No evento:</strong> recebe o SCD no Anfiteatro Garibaldi Brasil e é a casa do nosso Student Builder Group.</p>
+                <a class="partner__ig" href="https://www.instagram.com/ufac_oficial/" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg>
+                  <span>@ufac_oficial</span>
+                  <svg class="partner__ig-arrow" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Cota Bronze -->
+        <div class="tier" data-tier="bronze" style="--tier: var(--t-bronze)">
+          <h3 class="tier__title reveal">
+            <span class="tile tile--tier tile--sm" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-gem"/></svg></span>
+            Parceiro Bronze
+            <span class="pips" data-level="1" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </h3>
+          <ul class="partners partners--sm">
+            <li class="partner reveal" style="--d:0">
+              <div class="partner__logo">
+                <img class="partner__img" src="assets/img/partners/acrebom.png" alt="Logo da Sorveteria AcreBom" width="400" height="130" loading="lazy" decoding="async">
+              </div>
+              <div class="partner__body">
+                <p class="partner__kind">Sorveteria</p>
+                <h4 class="partner__name">AcreBom</h4>
+                <p class="partner__desc">Sorveteria acreana com loja na Av. Oeste, 403, no Conjunto Tucumã, a poucos minutos da UFAC. Vende sorvetes, picolés e açaí.</p>
+                <div class="partner__prizes">
+                  <p class="partner__role"><strong>No evento:</strong> sorteio de prêmios da AcreBom entre os participantes.</p>
+                  <ul class="prizes">
+                    <li><span class="tile tile--pink tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-popsicle"/></svg></span>1 embalagem com 10 picolés</li>
+                    <li><span class="tile tile--orange tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-icecream"/></svg></span>1 kg de sorvete</li>
+                    <li><span class="tile tile--purple tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-acai"/></svg></span>1 açaí M</li>
+                  </ul>
+                </div>
+                <a class="partner__ig" href="https://www.instagram.com/sorveteria_acrebom/" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg>
+                  <span>@sorveteria_acrebom</span>
+                  <svg class="partner__ig-arrow" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="sponsor reveal" aria-labelledby="titulo-sponsor">
+          <div class="sponsor__text">
+            <p class="eyebrow">Seja parceiro</p>
+            <h3 class="sponsor__title" id="titulo-sponsor">Sua marca no SCD Rio Branco</h3>
+            <p>Ainda há cotas abertas, de Bronze a Diamante. Fale com a organização pelo Meetup para apoiar a comunidade de tecnologia do Acre.</p>
+          </div>
+          <a class="btn btn--primary" href="https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/" target="_blank" rel="noopener">
+            Falar com a organização
+            <svg class="btn__icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ INSCRIÇÃO ============ -->
+    <section class="section cta" id="inscricao" aria-labelledby="titulo-cta" style="--accent: var(--green)">
+      <div class="container cta__grid">
+        <div class="cta__text">
+          <p class="eyebrow reveal">Inscrição</p>
+          <h2 class="cta__code reveal" id="titulo-cta"><code><span class="kw">if</span> curte_nuvem: <span data-scramble>garantir_vaga()</span></code><span class="caret" aria-hidden="true"></span></h2>
+          <p class="cta__lead reveal">A inscrição é gratuita e feita pelo Meetup. Por lá você também entra no grupo de WhatsApp do evento e recebe os avisos sobre convidados e programação.</p>
+        </div>
+
+        <div class="pass reveal">
+          <div class="pass__head">
+            <span>Passe de participante</span>
+            <span>Nº 2026</span>
+          </div>
+          <div class="pass__body">
+            <div class="pass__main">
+              <p class="pass__title">AWS Student Community Day</p>
+              <p class="pass__sub">Rio Branco - Acre</p>
+            </div>
+            <span class="checker checker--anim checker--lg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+          <dl class="pass__meta">
+            <div><dt>Data</dt><dd>18.12.2026</dd></div>
+            <div><dt>Horário</dt><dd>07:30–17:00</dd></div>
+            <div><dt>Local</dt><dd>UFAC</dd></div>
+            <div><dt>Valor</dt><dd>Gratuito</dd></div>
+          </dl>
+          <a class="btn btn--primary btn--block" href="https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/events/317016378/" target="_blank" rel="noopener">
+            Garantir minha vaga no Meetup
+            <svg class="btn__icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#g-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <svg class="chip" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true">
+          <path fill="currentColor" d="M2 0h1v1H2zM4 0h1v1H4zM6 0h1v1H6zM2 1h5v1H2zM2 7h5v1H2zM2 8h1v1H2zM4 8h1v1H4zM6 8h1v1H6zM1 2h1v5H1zM7 2h1v5H7zM0 2h1v1H0zM0 4h1v1H0zM0 6h1v1H0zM8 2h1v1H8zM8 4h1v1H8zM8 6h1v1H8z"/>
+        </svg>
+        <p><strong>AWS Student Builder Group</strong><br>at Federal University of Acre</p>
+      </div>
+      <nav class="footer__nav" aria-label="Links do rodapé">
+        <a href="#sobre">Sobre</a>
+        <a href="#programacao">Programação</a>
+        <a href="#convidados">Convidados</a>
+        <a href="#local">Local</a>
+        <a href="#parceiros">Parceiros</a>
+        <a href="https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/events/317016378/" target="_blank" rel="noopener">Inscrição no Meetup</a>
+      </nav>
+      <div class="footer__love">
+        <pre class="heart" aria-hidden="true">      ..          .
+   :######:.  .:#####:.
+ .##########::#######:::.
+.#################:::::::
+.###############:::::::::.
+ #############:::::::::::
+ .#########:::::::::::::.
+  .######::::::::::::::
+    :##::::::::::::::.
+     .::::::::::::::
+       .:::::::::.
+          .::::.
+           .::.
+            ..</pre>
+        <p>Feito por estudantes, no Acre.</p>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>© 2026 AWS Student Builder Group at Federal University of Acre. Evento organizado por estudantes, com apoio da Amazon Web Services.</p>
+      <p>Amazon Web Services, AWS e o logotipo da AWS são marcas comerciais da Amazon.com, Inc. ou de suas afiliadas.</p>
+    </div>
+  </footer>
+</body>
+</html>

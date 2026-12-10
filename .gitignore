@@ -1,0 +1,16 @@
+# Arquivos-fonte de identidade visual e artes (ficam só no computador)
+design/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Logs e temporários
+*.log
+*.tmp
