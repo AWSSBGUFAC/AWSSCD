@@ -725,7 +725,7 @@
           const title = session.querySelector('.agenda__title');
           showMessage(title ? title.textContent : 'Student Community Day', session.dataset.start + ' – ' + session.dataset.end);
         } else {
-          showMessage('Student Community Day', 'Anfiteatro Garibaldi Brasil');
+          showMessage('Student Community Day', 'Sala Manuel Alves · Centro de Convenções');
         }
       } else {
         root.dataset.state = 'after';

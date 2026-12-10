@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:scd-rio-branco-2026@aws-sbg-ufac
-DTSTAMP:20261210T000000Z
+SEQUENCE:1
+DTSTAMP:20261210T225043Z
 DTSTART:20261218T123000Z
 DTEND:20261218T220000Z
 SUMMARY:AWS Student Community Day Rio Branco - Acre
-LOCATION:Anfiteatro Garibaldi Brasil - UFAC\, Rodovia BR-364\, Km 04\, D
- istrito Industrial\, Rio Branco - AC
-DESCRIPTION:Conferencia anual do AWS Student Builder Group at UFAC. Inscr
- icao gratuita: https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-unive
+LOCATION:Sala Manuel Alves - Centro de Convenções da Ufac\, Rodovia BR-36
+ 4\, Km 04\, Rio Branco - AC
+GEO:-9.956083;-67.862717
+DESCRIPTION:Conferência anual do AWS Student Builder Group at UFAC. Inscri
+ ção gratuita: https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-unive
  rsity-of-acre/events/317016378/
-URL:https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-ac
- re/events/317016378/
+URL:https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre
+ /events/317016378/
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@
 Site de divulgação do **AWS Student Community Day Rio Branco - Acre**, organizado pelo AWS Student Builder Group at Federal University of Acre (UFAC).
 
 - **Data:** sexta-feira, 18 de dezembro de 2026, das 07:30 às 17:00 (horário do Acre)
-- **Local:** Anfiteatro Garibaldi Brasil, UFAC, Rodovia BR-364, Km 04, Rio Branco - AC
+- **Local:** Sala Manuel Alves, Centro de Convenções da Ufac, Rodovia BR-364, Km 04, Rio Branco - AC ([mapa](https://maps.app.goo.gl/73NCUNHmc8hZqmF28))
 - **Inscrição (gratuita):** [Meetup](https://www.meetup.com/pt-BR/aws-sbg-at-ufac-federal-university-of-acre/events/317016378/)
 
 Site estático: só HTML, CSS e JavaScript, sem build e sem dependências.
