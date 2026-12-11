@@ -993,10 +993,12 @@ button { font: inherit; color: inherit; }
   background-image: radial-gradient(#1d1e23 1px, transparent 1.5px);
   background-size: 16px 16px;
 }
-.partners--sm .partner__logo { min-height: 150px; }
+.partners--sm .partner__logo { min-height: 0; height: 176px; padding: 24px; } /* mesma altura para logos de formatos diferentes */
 .partner__aws { width: 150px; height: auto; color: var(--text); }
 .partner__img { width: 240px; height: auto; }
 .partners--sm .partner__img { width: 170px; }
+.partners--sm .partner__img--mark { width: 88px; }   /* logos só com símbolo */
+.partners--sm .partner__img--round { width: 112px; border-radius: 50%; } /* logos redondos */
 
 .partner__body { display: flex; flex: 1; flex-direction: column; gap: 10px; padding: 24px 28px 28px; }
 .partner__kind {
