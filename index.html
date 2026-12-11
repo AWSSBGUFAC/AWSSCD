@@ -92,6 +92,7 @@
     <symbol id="g-gem" viewBox="0 0 64 64"><path d="M19 13h26l11 13H8ZM8 30h48L32 56Z"/></symbol>
     <symbol id="g-icecream" viewBox="0 0 64 64"><circle cx="32" cy="23" r="13"/><path d="M19 33h26L32 57Z"/></symbol>
     <symbol id="g-popsicle" viewBox="0 0 64 64"><path d="M24 8h16a8 8 0 0 1 8 8v26H16V16a8 8 0 0 1 8-8ZM28 46h8v12h-8Z"/></symbol>
+    <symbol id="g-gift" viewBox="0 0 64 64"><circle cx="25" cy="15" r="5"/><circle cx="39" cy="15" r="5"/><path d="M10 22h19v10H10zM35 22h19v10H35zM14 35h15v20H14zM35 35h15v20H35z"/></symbol>
     <symbol id="g-acai" viewBox="0 0 64 64"><circle cx="23" cy="18" r="6"/><circle cx="33" cy="15" r="6"/><circle cx="42" cy="19" r="6"/><path d="M12 26h40l-6 30H18Z"/></symbol>
     <symbol id="i-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm5.25-4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"/></symbol>
 
@@ -441,7 +442,7 @@
           <li class="agenda__item reveal" data-start="15:15" data-end="15:45" data-type="sorteio">
             <p class="agenda__time"><time datetime="2026-12-18T15:15-05:00">15:15</time><span>– 15:45</span></p>
             <p class="agenda__type"><span class="tile tile--pink tile--xs"><svg viewBox="0 0 64 64"><use href="#g-dice"/></svg></span>Sorteio</p>
-            <div class="agenda__body"><h3 class="agenda__title">Coffee break e sorteio de brindes (swags AWS)</h3><p class="agenda__note">+ prêmios da AcreBom: 10 picolés, 1 kg de sorvete e 1 açaí M</p></div>
+            <div class="agenda__body"><h3 class="agenda__title">Coffee break e sorteio de brindes (swags AWS)</h3><p class="agenda__note">+ prêmios dos parceiros: 10 picolés, 1 kg de sorvete e 1 açaí M da AcreBom e um kit surpresa da Cat Candy Store</p></div>
             <p class="agenda__dur">30 min</p>
           </li>
           <li class="agenda__item reveal" data-start="15:45" data-end="16:45" data-type="painel">
@@ -810,10 +811,12 @@
             </li>
             <li class="partner reveal" style="--d:1">
               <div class="partner__logo">
-                <img class="partner__img partner__img--mark" src="assets/img/partners/prontofy.png" alt="Logo da Prontofy Med" width="240" height="237" loading="lazy" decoding="async">
+                <img class="partner__img partner__img--mark" src="assets/img/partners/prontofy.png" alt="Logo da Prontofy" width="240" height="237" loading="lazy" decoding="async">
               </div>
               <div class="partner__body">
-                <h4 class="partner__name">Prontofy Med</h4>
+                <p class="partner__kind">Gestão de clínicas</p>
+                <h4 class="partner__name">Prontofy</h4>
+                <p class="partner__desc">Sistema para clínicas que reúne agenda, prontuário eletrônico e faturamento de convênios num só lugar. Uma inteligência artificial ajuda a montar a configuração da clínica, e a equipe revisa antes de valer.</p>
                 <p class="partner__role"><strong>No evento:</strong> apoia o coffee break.</p>
                 <a class="partner__ig" href="https://www.instagram.com/prontofymed/" target="_blank" rel="noopener">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg>
@@ -827,7 +830,15 @@
                 <img class="partner__img partner__img--round" src="assets/img/partners/cat-candy-store.jpg" alt="Logo da Cat Candy Store" width="320" height="320" loading="lazy" decoding="async">
               </div>
               <div class="partner__body">
+                <p class="partner__kind">Loja kawaii e geek</p>
                 <h4 class="partner__name">Cat Candy Store</h4>
+                <p class="partner__desc">Loja de artigos kawaii, nerd/geek, K-pop e personalizados.</p>
+                <div class="partner__prizes">
+                  <p class="partner__role"><strong>No evento:</strong> sorteio de um prêmio da loja entre os participantes.</p>
+                  <ul class="prizes">
+                    <li><span class="tile tile--pink tile--xs" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#g-gift"/></svg></span>1 kit surpresa da Cat Candy Store</li>
+                  </ul>
+                </div>
                 <a class="partner__ig" href="https://www.instagram.com/cat_candy_store/" target="_blank" rel="noopener">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg>
                   <span>@cat_candy_store</span>
