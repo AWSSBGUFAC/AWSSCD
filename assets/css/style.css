@@ -724,7 +724,6 @@ button { font: inherit; color: inherit; }
 .agenda__tbd { margin-top: 4px; font-family: var(--font-mono); font-size: .8125rem; color: var(--text-3); }
 .agenda__tbd::before { content: "[ "; } .agenda__tbd::after { content: " ]"; }
 .agenda__dur { justify-self: end; font-family: var(--font-mono); font-size: .8125rem; color: var(--text-3); }
-.agenda__note { margin-top: 4px; font-family: var(--font-mono); font-size: .8125rem; color: var(--pink); }
 
 .agenda__item--break .agenda__title { font-weight: 400; color: var(--text-2); }
 
