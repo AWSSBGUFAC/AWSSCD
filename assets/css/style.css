@@ -258,12 +258,12 @@ button { font: inherit; color: inherit; }
 .compo--small { --cols: 4; --rows: 4; width: 256px; }
 .compo--stage { --cols: 7; --rows: 7; }
 
-.tile.is-in  { animation: tile-in .34s steps(4, end) both; }
-.tile.is-out { animation: tile-out .3s steps(4, end) both; pointer-events: none; }
+.tile.is-in  { animation: tile-in .32s ease-out both; }
+.tile.is-out { animation: tile-out .24s ease-in both; pointer-events: none; }
 .tile.is-flash { animation: tile-flash .5s steps(2, end); }
 
-@keyframes tile-in  { from { clip-path: inset(50%); } to { clip-path: inset(0); } }
-@keyframes tile-out { from { clip-path: inset(0); } to { clip-path: inset(50%); } }
+@keyframes tile-in  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes tile-out { from { opacity: 1; } to { opacity: 0; } }
 @keyframes tile-flash { 0%, 100% { background: var(--tc); } 50% { background: var(--td); } }
 @keyframes ghost { from { opacity: 1; } to { opacity: 0; } }
 

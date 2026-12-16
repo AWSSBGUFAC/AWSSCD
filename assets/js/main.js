@@ -155,13 +155,13 @@
       this.tiles = new Map();
       this.timer = null;
       this.onScreen = false;
+      this.introStarted = false;
       this.lastCell = '';
       this.lastHover = null;
 
       this.readGrid();
       this.adopt();
       this.seed(false); // completa até a densidade desejada
-      this.intro();
       this.bind();
 
       // A altura da coluna muda quando as fontes carregam
@@ -308,6 +308,8 @@
     }
 
     intro() {
+      if (this.introStarted) return;
+      this.introStarted = true;
       if (reduced()) return;
       const list = [...this.tiles.values()].sort((a, b) => (a._r - a._c) - (b._r - b._c));
       list.forEach((tile, i) => this.animateIn(tile, 120 + i * 70));
@@ -358,7 +360,11 @@
     }
 
     bind() {
-      watch(this.el, (vis) => { this.onScreen = vis; this.sync(); });
+      watch(this.el, (vis) => {
+        this.onScreen = vis;
+        if (vis) this.intro();
+        this.sync();
+      });
       document.addEventListener('visibilitychange', () => this.sync());
 
       // Passar o mouse em um tile gira o símbolo
@@ -456,7 +462,7 @@
       vis.textContent = text;
     }, duration + 300);
     const frame = (now) => {
-      if (now - last >= 45) {
+      if (now - last >= 70) {
         last = now;
         const p = Math.min(1, (now - start) / duration);
         const done = Math.floor(p * text.length);
@@ -665,7 +671,7 @@
       this.base = VOXEL_COLORS[el.dataset.color] || VOXEL_COLORS.blue;
       this.shape = el.dataset.silhueta || 'curto';
       this.group = this.shape === 'grupo';
-      this.n = parseInt(el.dataset.grade, 10) || (this.group ? 26 : 18);
+      this.n = parseInt(el.dataset.grade, 10) || (this.group ? 20 : 14);
       this.media = el.closest('.speaker__media') || el.parentElement;
       this.photo = this.media.querySelector('.speaker__photo');
       this.canvas = document.createElement('canvas');
@@ -771,7 +777,7 @@
       const w = this.el.clientWidth;
       const h = this.el.clientHeight;
       if (!w || !h) return;
-      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      const dpr = Math.min(1.5, window.devicePixelRatio || 1);
       const W = Math.round(w * dpr);
       const H = Math.round(h * dpr);
       if (this.canvas.width !== W || this.canvas.height !== H) {
